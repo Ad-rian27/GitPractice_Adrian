@@ -1,0 +1,2 @@
+Git is a distributed version control system(DVCS) where complete codebase including full version history is mirrored on the developer's computer.
+It allows collaboration between developers. Git has 3 stages:- Working directory, Staging and Repository.
