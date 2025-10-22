@@ -1,0 +1,10 @@
+1. git init - Initialize a new Git repository
+2. git clone - Copy a remote repository to local
+3. git status - Check changes in working directory
+4. git add - Stage files for commit
+5. git commit - Save staged changes locally
+6. git push - Upload commits to remote repository
+7. git pull - Fetch and merge changes from remote
+8. git branch - Manage branches
+9. git checkout - Switch between branches
+10. git merge - Merge one branch into another
